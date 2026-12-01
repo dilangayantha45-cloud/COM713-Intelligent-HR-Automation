@@ -1,0 +1,121 @@
+request_id,request_text,category,source_type
+SYN-0001,How many annual leave days do I have left?,Leave management,synthetic
+SYN-0002,I want to request two days of annual leave next week.,Leave management,synthetic
+SYN-0003,Can you tell me my remaining holiday balance?,Leave management,synthetic
+SYN-0004,My leave application is waiting for approval.,Leave management,synthetic
+SYN-0005,Please cancel my leave request for Friday.,Leave management,synthetic
+SYN-0006,How do I apply for sick leave?,Leave management,synthetic
+SYN-0007,I need to update dates on my holiday request.,Leave management,synthetic
+SYN-0008,Is my annual leave approved?,Leave management,synthetic
+SYN-0009,Can I carry forward unused leave days?,Leave management,synthetic
+SYN-0010,Where can I find the leave policy?,Leave management,synthetic
+SYN-0011,Please check the status of my time off request.,Leave management,synthetic
+SYN-0012,I need to submit a leave application next month.,Leave management,synthetic
+SYN-0013,Where can I find the employee handbook?,Employee queries,synthetic
+SYN-0014,Who should I contact about an HR policy?,Employee queries,synthetic
+SYN-0015,Please explain the probation policy.,Employee queries,synthetic
+SYN-0016,How do I update my personal details?,Employee queries,synthetic
+SYN-0017,I have a question about company benefits.,Employee queries,synthetic
+SYN-0018,Can you share HR contact details?,Employee queries,synthetic
+SYN-0019,What is the process for requesting an employment letter?,Employee queries,synthetic
+SYN-0020,Where can I download the staff handbook?,Employee queries,synthetic
+SYN-0021,Could you explain the employee grievance process?,Employee queries,synthetic
+SYN-0022,I need general information about HR.,Employee queries,synthetic
+SYN-0023,How do I request a salary certificate?,Employee queries,synthetic
+SYN-0024,What are the office working hours?,Employee queries,synthetic
+SYN-0025,My payslip is not available this month.,Payroll queries,synthetic
+SYN-0026,Can you explain a deduction on my salary?,Payroll queries,synthetic
+SYN-0027,When will the monthly salary be paid?,Payroll queries,synthetic
+SYN-0028,My overtime payment is missing.,Payroll queries,synthetic
+SYN-0029,Please help me understand my payslip.,Payroll queries,synthetic
+SYN-0030,My bank salary payment seems incorrect.,Payroll queries,synthetic
+SYN-0031,How can I download previous payslips?,Payroll queries,synthetic
+SYN-0032,Can payroll check my tax deduction?,Payroll queries,synthetic
+SYN-0033,My salary payment has not arrived.,Payroll queries,synthetic
+SYN-0034,I have a question about my bonus payment.,Payroll queries,synthetic
+SYN-0035,Why is there a deduction from my pay?,Payroll queries,synthetic
+SYN-0036,Please check the overtime amount on my payslip.,Payroll queries,synthetic
+SYN-0037,My attendance record shows an incorrect absence.,Attendance management,synthetic
+SYN-0038,How can I correct a missed clock-in?,Attendance management,synthetic
+SYN-0039,I forgot to clock out yesterday.,Attendance management,synthetic
+SYN-0040,My timesheet has the wrong working hours.,Attendance management,synthetic
+SYN-0041,Please update my attendance record.,Attendance management,synthetic
+SYN-0042,The biometric machine did not record my entry.,Attendance management,synthetic
+SYN-0043,How do I submit an attendance correction?,Attendance management,synthetic
+SYN-0044,My shift attendance is missing from the system.,Attendance management,synthetic
+SYN-0045,I was marked absent but I was at work.,Attendance management,synthetic
+SYN-0046,Can my manager review my timesheet?,Attendance management,synthetic
+SYN-0047,My clock-in time is incorrect.,Attendance management,synthetic
+SYN-0048,Where can I view my attendance history?,Attendance management,synthetic
+SYN-0049,I would like to enrol in a leadership course.,Training requests,synthetic
+SYN-0050,How can I request training approval?,Training requests,synthetic
+SYN-0051,Please share available training programmes.,Training requests,synthetic
+SYN-0052,I need access to the online learning platform.,Training requests,synthetic
+SYN-0053,Can I register for the upcoming workshop?,Training requests,synthetic
+SYN-0054,Where can I find the training calendar?,Training requests,synthetic
+SYN-0055,I want to request a professional certification course.,Training requests,synthetic
+SYN-0056,Is there a budget for external training?,Training requests,synthetic
+SYN-0057,Please help me book a compliance training session.,Training requests,synthetic
+SYN-0058,How do I submit a learning request?,Training requests,synthetic
+SYN-0059,I would like to attend a technical training course.,Training requests,synthetic
+SYN-0060,Can you confirm my training registration?,Training requests,synthetic
+SYN-0061,What is the status of my job application?,Recruitment requests,synthetic
+SYN-0062,Can you share the interview schedule?,Recruitment requests,synthetic
+SYN-0063,I would like to refer a candidate for the vacancy.,Recruitment requests,synthetic
+SYN-0064,Where can I submit a CV for an open position?,Recruitment requests,synthetic
+SYN-0065,Please provide an update on the recruitment process.,Recruitment requests,synthetic
+SYN-0066,Has the interview panel confirmed the date?,Recruitment requests,synthetic
+SYN-0067,How do I request approval to open a vacancy?,Recruitment requests,synthetic
+SYN-0068,I need information about onboarding a new hire.,Recruitment requests,synthetic
+SYN-0069,Can you confirm receipt of my application?,Recruitment requests,synthetic
+SYN-0070,What documents are needed for a new employee?,Recruitment requests,synthetic
+SYN-0071,Please share the job description for this role.,Recruitment requests,synthetic
+SYN-0072,When will shortlisted candidates be contacted?,Recruitment requests,synthetic
+AUG-001,Where should I send my CV for the advertised vacancy?,Recruitment requests,synthetic_augmented
+AUG-002,Has the recruitment team received my job application?,Recruitment requests,synthetic_augmented
+AUG-003,When will shortlisted candidates be contacted?,Recruitment requests,synthetic_augmented
+AUG-004,Can I get an update on my interview appointment?,Recruitment requests,synthetic_augmented
+AUG-005,How do I apply for an internal job vacancy?,Recruitment requests,synthetic_augmented
+AUG-006,What documents are required for a new job application?,Recruitment requests,synthetic_augmented
+AUG-007,I would like to know the status of my candidate application.,Recruitment requests,synthetic_augmented
+AUG-008,How can I refer an external candidate for an available position?,Recruitment requests,synthetic_augmented
+AUG-009,I would like to enrol in a professional development course.,Training requests,synthetic_augmented
+AUG-010,How can I register for the next technical training programme?,Training requests,synthetic_augmented
+AUG-011,Can the company sponsor my professional certification?,Training requests,synthetic_augmented
+AUG-012,Please provide the available leadership development courses.,Training requests,synthetic_augmented
+AUG-013,I need approval to attend an external training workshop.,Training requests,synthetic_augmented
+AUG-014,Where can I find the schedule for upcoming compliance training sessions?,Training requests,synthetic_augmented
+AUG-015,Can I claim reimbursement for an approved professional certification course?,Training requests,synthetic_augmented
+AUG-016,I would like to request advanced technical skills training.,Training requests,synthetic_augmented
+AUG-017,What are the normal office working hours?,Employee queries,synthetic_augmented
+AUG-018,Where can I find the employee handbook?,Employee queries,synthetic_augmented
+AUG-019,Who should I contact about updating my personal details?,Employee queries,synthetic_augmented
+AUG-020,Can you explain the company's remote working policy?,Employee queries,synthetic_augmented
+AUG-021,Where can I access the HR department contact details?,Employee queries,synthetic_augmented
+AUG-022,How can I update my emergency contact information?,Employee queries,synthetic_augmented
+AUG-023,What is the procedure for requesting an employment letter?,Employee queries,synthetic_augmented
+AUG-024,Where can I find information about company policies?,Employee queries,synthetic_augmented
+AUG-025,How many annual leave days are available to employees?,Leave management,synthetic_augmented
+AUG-026,I need to apply for annual leave next month.,Leave management,synthetic_augmented
+AUG-027,Can you check my remaining holiday entitlement?,Leave management,synthetic_augmented
+AUG-028,How do I cancel an approved leave application?,Leave management,synthetic_augmented
+AUG-029,Can I carry forward unused annual leave?,Leave management,synthetic_augmented
+AUG-030,My leave request is still awaiting manager approval.,Leave management,synthetic_augmented
+AUG-031,I need to request sick leave for tomorrow.,Leave management,synthetic_augmented
+AUG-032,Where can I view my leave application history?,Leave management,synthetic_augmented
+AUG-033,My monthly salary payment has not arrived.,Payroll queries,synthetic_augmented
+AUG-034,Can I receive a copy of my latest payslip?,Payroll queries,synthetic_augmented
+AUG-035,There appears to be an error in my salary deduction.,Payroll queries,synthetic_augmented
+AUG-036,When is the monthly payroll processed?,Payroll queries,synthetic_augmented
+AUG-037,How can I query an incorrect overtime payment?,Payroll queries,synthetic_augmented
+AUG-038,Please explain the deductions shown on my payslip.,Payroll queries,synthetic_augmented
+AUG-039,My bank account details need to be updated for salary payments.,Payroll queries,synthetic_augmented
+AUG-040,I have a question about my monthly salary calculation.,Payroll queries,synthetic_augmented
+AUG-041,My attendance record shows an incorrect absence.,Attendance management,synthetic_augmented
+AUG-042,I forgot to clock in when I arrived at work.,Attendance management,synthetic_augmented
+AUG-043,How can I correct a missed clock-out entry?,Attendance management,synthetic_augmented
+AUG-044,My timesheet is showing the wrong working hours.,Attendance management,synthetic_augmented
+AUG-045,Please help me update an incorrect attendance entry.,Attendance management,synthetic_augmented
+AUG-046,The attendance system did not record my check-in.,Attendance management,synthetic_augmented
+AUG-047,How do I submit a correction to my timesheet?,Attendance management,synthetic_augmented
+AUG-048,My recorded working hours are different from my actual hours.,Attendance management,synthetic_augmented
